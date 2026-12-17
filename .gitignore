@@ -2,3 +2,7 @@
 *.obj
 *.pdb
 *.ilk
+obj/
+.vs/
+*.user
+
