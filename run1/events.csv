@@ -1,0 +1,5 @@
+time;event_id;topic;value;publisher
+23:20:00.126;E1;TEMP;21;C
+23:20:00.466;E2;BUILD;OK;C
+23:20:00.817;E3;TEMP;23;C
+23:20:01.535;E4;TEMP;25;C
